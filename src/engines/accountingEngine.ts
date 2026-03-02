@@ -8,7 +8,7 @@ import type {
 } from '@/types'
 
 // Normal side for each account type (debits increase assets/expenses, credits increase liabilities/equity/revenue)
-const NORMAL_SIDES: Record<AccountType, 'debit' | 'credit'> = {
+export const NORMAL_SIDES: Record<AccountType, 'debit' | 'credit'> = {
   Asset: 'debit',
   Liability: 'credit',
   Equity: 'credit',

@@ -148,6 +148,19 @@ export interface EquityStatementData {
   totalEnding: number
 }
 
+// Insight narrative types
+export interface InsightStep {
+  type: 'journal' | 'account' | 'statement' | 'cashflow' | 'principle'
+  summary: string
+  detail: string
+}
+
+export interface InsightResult {
+  title: string
+  steps: InsightStep[]
+  summary: string
+}
+
 // Sensitivity slider state
 export interface Sensitivities {
   revenueScale: number    // 0.5–1.5, default 1.0
