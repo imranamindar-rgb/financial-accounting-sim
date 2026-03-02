@@ -11,6 +11,7 @@ export function Toolbar() {
     selectedCompany, setSelectedCompany,
     cashFlowMethod, setCashFlowMethod,
     sensitivityPanelVisible, setSensitivityPanelVisible,
+    setPolicyModalVisible,
     drawerVisible, setDrawerVisible,
     undo, redo, reset,
     historyIndex, history,
@@ -139,7 +140,7 @@ export function Toolbar() {
           </button>
 
           <div className="toolbar-group">
-            <button className="btn" title="Compare accounting policies">Compare</button>
+            <button className="btn" title="Compare accounting policies" onClick={() => setPolicyModalVisible(true)}>Compare</button>
             <button
               className={`btn ${drawerVisible ? 'active' : ''}`}
               onClick={() => setDrawerVisible(!drawerVisible)}

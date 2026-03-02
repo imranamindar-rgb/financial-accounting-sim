@@ -39,6 +39,7 @@ interface SimulatorState {
   activeTab: 'statements' | 'ma-simulator'
   drawerVisible: boolean
   sensitivityPanelVisible: boolean
+  policyModalVisible: boolean
 
   // Selectors
   selectedTopic: string
@@ -61,6 +62,7 @@ interface SimulatorState {
   setActiveTab: (tab: 'statements' | 'ma-simulator') => void
   setDrawerVisible: (v: boolean) => void
   setSensitivityPanelVisible: (v: boolean) => void
+  setPolicyModalVisible: (v: boolean) => void
   setSelectedTopic: (topic: string) => void
   setSelectedCompany: (name: string) => void
   setCashFlowMethod: (method: 'indirect' | 'direct') => void
@@ -86,6 +88,7 @@ export const useSimulatorStore = create<SimulatorState>()(
         activeTab: 'statements',
         drawerVisible: true,
         sensitivityPanelVisible: false,
+        policyModalVisible: false,
         selectedTopic: '',
         selectedCompany: DEFAULT_COMPANY,
         cashFlowMethod: 'indirect',
@@ -146,6 +149,7 @@ export const useSimulatorStore = create<SimulatorState>()(
         setActiveTab: (activeTab) => set({ activeTab }),
         setDrawerVisible: (drawerVisible) => set({ drawerVisible }),
         setSensitivityPanelVisible: (sensitivityPanelVisible) => set({ sensitivityPanelVisible }),
+        setPolicyModalVisible: (policyModalVisible) => set({ policyModalVisible }),
         setSelectedTopic: (selectedTopic) => set({ selectedTopic }),
         setCashFlowMethod: (cashFlowMethod) => set({ cashFlowMethod }),
 
